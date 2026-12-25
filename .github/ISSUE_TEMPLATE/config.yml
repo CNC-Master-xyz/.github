@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Wrong code in an Academy table
+    url: https://github.com/CNC-Master-xyz/.github/issues
+    about: Corrections for the G-code and M-code tables on cnc-master.xyz.
+  - name: Email
+    url: mailto:info@cnc-master.xyz
+    about: For anything that should not be public.
