@@ -78,7 +78,7 @@ Open the drawing of your customer. DimoMark numbers each dimension with a balloo
 
 ## CNC-Master Academy
 
-The **[Academy](https://cnc-master.xyz/en/academy/)** explains NC code from the start: G-code basics, CAD and CAM practice, and reference tables for Fanuc, Heidenhain, Hurco and Okuma controls. It is available in English and German.
+The **[Academy](https://cnc-master.xyz/en/academy/)** explains NC code from the start: G-code basics, CAD and CAM practice, and reference tables for Fanuc, Heidenhain, Hurco, Mazak, Okuma and Siemens controls. It is available in English and German.
 
 ## Contact
 
