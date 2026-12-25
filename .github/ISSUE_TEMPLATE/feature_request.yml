@@ -1,0 +1,16 @@
+name: Request
+description: Something the tool should do and does not.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: The task in your shop
+      description: What you are trying to get done, and how you do it today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How the tool could help. Leave empty if you have none yet.
